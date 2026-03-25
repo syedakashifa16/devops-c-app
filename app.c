@@ -30,3 +30,12 @@ int main() {
     addNumbers();
     return 0;
 }
+void menu() {
+    printf("1. Greet User\n");
+    printf("2. Exit\n");
+}
+int main() {
+    printf("Welcome to DevOps C App\n");
+    menu();
+    return 0;
+}
